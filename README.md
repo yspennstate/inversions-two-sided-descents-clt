@@ -1,5 +1,7 @@
 # A joint central limit theorem for inversions and two-sided descents
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24274300](https://doi.org/10.5281/zenodo.24274300) (all versions).
 
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
